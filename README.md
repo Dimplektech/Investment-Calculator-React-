@@ -1,4 +1,4 @@
-# Investment Calculator
+# Investment Calculator(Using React)
 
 A modern, interactive investment calculator built with React and Vite that helps users calculate compound investment returns over time.
 
@@ -67,7 +67,7 @@ Displays the calculated results in a formatted table showing year-by-year invest
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone <https://github.com/Dimplektech/Investment-Calculator-React-.git>
 cd investment-calculator
 ```
 
@@ -132,4 +132,3 @@ Where:
 - Mobile app version
 - Different investment scenarios comparison
 
-# Investment-Calculator-React-
